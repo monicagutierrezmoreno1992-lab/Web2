@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Panel MonIA – Consultora</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-circle">M</div>
+        <div class="logo-text">
+          <span class="logo-title">MonIA Panel</span>
+          <span class="logo-subtitle">Consultora & Agente del cambio</span>
+        </div>
+      </div>
+
+      <div class="sidebar-search">
+        <input id="globalSearch" type="text" placeholder="Buscar en el panel..." />
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Favoritos</div>
+        <button class="sidebar-item" data-section="clientes">
+          <span>⭐ Clientes</span>
+        </button>
+        <button class="sidebar-item" data-section="facturacion">
+          <span>⭐ Facturación</span>
+        </button>
+        <button class="sidebar-item" data-section="contenido">
+          <span>⭐ Contenido</span>
+        </button>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-title">Panel</div>
+        <button class="sidebar-item active" data-section="clientes">
+          <span>👥 Clientes</span>
+        </button>
+        <button class="sidebar-item" data-section="plantillas">
+          <span>📑 Plantillas</span>
+        </button>
+        <button class="sidebar-item" data-section="herramientas">
+          <span>🧰 Herramientas</span>
+        </button>
+        <button class="sidebar-item" data-section="documentos">
+          <span>📂 Documentos</span>
+        </button>
+        <button class="sidebar-item" data-section="seguimientos">
+          <span>📌 Seguimientos</span>
+        </button>
+        <button class="sidebar-item" data-section="facturacion">
+          <span>💶 Facturación</span>
+        </button>
+        <button class="sidebar-item" data-section="tareas">
+          <span>✅ Tareas</span>
+        </button>
+        <button class="sidebar-item" data-section="contenido">
+          <span>📝 Contenido</span>
+        </button>
+        <button class="sidebar-item" data-section="estrategia">
+          <span>🎯 Estrategia</span>
+        </button>
+        <button class="sidebar-item" data-section="configuracion">
+          <span>⚙️ Configuración</span>
+        </button>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="mode-label">Modo consultora</span>
+        <label class="switch">
+          <input type="checkbox" id="consultantMode" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <header class="main-header">
+        <div>
+          <h1 id="sectionTitle">Clientes</h1>
+          <p id="sectionSubtitle">Gestión de clientes y proyectos activos.</p>
+        </div>
+        <div class="user-badge">
+          <div class="user-avatar">M</div>
+          <div class="user-info">
+            <span class="user-name">Mónica Gutiérrez</span>
+            <span class="user-role">Consultora & Gaming influencer</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="main-content">
+        <!-- CLIENTES -->
+        <div class="section-view" id="view-clientes">
+          <div class="grid two-columns">
+            <div class="card">
+              <div class="card-header">
+                <h2>Clientes activos</h2>
+                <span class="tag">Ejemplo</span>
+              </div>
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Cliente</th>
+                    <th>Sector</th>
+                    <th>Estado</th>
+                    <th>Próximo paso</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Studio PixelWave</td>
+                    <td>Indie gaming</td>
+                    <td><span class="status status-active">En marcha</span></td>
+                    <td>Workshop de estrategia de contenido</td>
+                  </tr>
+                  <tr>
+                    <td>LevelUp Esports</td>
+                    <td>Esports</td>
+                    <td><span class="status status-pending">Propuesta enviada</span></td>
+                    <td>Revisión de propuesta y call</td>
+                  </tr>
+                  <tr>
+                    <td>GameMinds Agency</td>
+                    <td>Marketing gaming</td>
+                    <td><span class="status status-paused">En pausa</span></td>
+                    <td>Esperando feedback interno</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h2>Ficha de cliente – Ejemplo</h2>
+              </div>
+              <div class="detail">
+                <h3>Studio PixelWave</h3>
+                <p class="muted">Consultoría de estrategia de contenido y posicionamiento en el sector gaming.</p>
+
+                <div class="detail-grid">
+                  <div>
+                    <h4>Datos básicos</h4>
+                    <p><strong>Sector:</strong> Indie gaming</p>
+                    <p><strong>Tamaño:</strong> Estudio pequeño (5–10 personas)</p>
+                    <p><strong>Contacto:</strong> contacto@pixelwave.studio</p>
+                  </div>
+                  <div>
+                    <h4>Estado</h4>
+                    <p><strong>Fase:</strong> Implementación</p>
+                    <p><strong>Inicio:</strong> 10/01/2026</p>
+                    <p><strong>Prioridad:</strong> Alta</p>
+                  </div>
+                </div>
+
+                <h4>Necesidades detectadas</h4>
+                <ul class="list">
+                  <li>Claridad en la propuesta de valor para jugadores y publishers.</li>
+                  <li>Calendario de contenido alineado con lanzamientos.</li>
+                  <li>Mejorar procesos internos de comunicación.</li>
+                </ul>
+
+                <h4>Plan de acción</h4>
+                <ol class="list">
+                  <li>Workshop de visión y posicionamiento.</li>
+                  <li>Definición de pilares de contenido.</li>
+                  <li>Diseño de calendario editorial trimestral.</li>
+                  <li>Implementación de herramientas de seguimiento.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PLANTILLAS -->
+        <div class="section-view hidden" id="view-plantillas">
+          <div class="grid two-columns">
+            <div class="card">
+              <div class="card-header">
+                <h2>Plantillas clave</h2>
+              </div>
+              <ul class="list">
+                <li>Plantilla de evaluación inicial de cliente</li>
+                <li>Plantilla de recomendaciones estratégicas</li>
+                <li>Plantilla de plan de acción por fases</li>
+                <li>Plantilla de propuesta / presupuesto</li>
+                <li>Plantilla de informe mensual</li>
+                <li>Plantilla de sesión 1: diagnóstico</li>
+                <li>Plantilla de sesión 2: estrategia</li>
+                <li>Plantilla de sesión 3: implementación</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h2>Ejemplo – Plantilla de evaluación</h2>
+              </div>
+              <div class="detail">
+                <h4>Bloques</h4>
+                <ul class="list">
+                  <li>Contexto del cliente</li>
+                  <li>Objetivos declarados</li>
+                  <li>Situación actual</li>
+                  <li>Fortalezas</li>
+                  <li>Bloqueos</li>
+                  <li>Oportunidades</li>
+                  <li>Recomendaciones iniciales</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERRAMIENTAS -->
+        <div class="section-view hidden" id="view-herramientas">
+          <div class="card">
+            <div class="card-header">
+              <h2>Catálogo de herramientas – Ejemplo</h2>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Nombre</th>
+                  <th>Categoría</th>
+                  <th>Uso principal</th>
+                  <th>Notas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Notion</td>
+                  <td>Productividad</td>
+                  <td>Documentación, bases de datos, organización interna.</td>
+                  <td>Base para procesos y plantillas.</td>
+                </tr>
+                <tr>
+                  <td>Slack / Discord</td>
+                  <td>Comunicación</td>
+                  <td>Comunicación con equipos y comunidades.</td>
+                  <td>Ideal para proyectos gaming.</td>
+                </tr>
+                <tr>
+                  <td>Google Drive</td>
+                  <td>Documentos</td>
+                  <td>Almacenamiento de archivos y recursos.</td>
+                  <td>Complemento a tu panel.</td>
+                </tr>
+                <tr>
+                  <td>ClickUp / Asana</td>
+                  <td>Gestión de proyectos</td>
+                  <td>Seguimiento de tareas y proyectos grandes.</td>
+                  <td>Para clientes con equipos grandes.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- DOCUMENTOS -->
+        <div class="section-view hidden" id="view-documentos">
+          <div class="grid two-columns">
+            <div class="card">
+              <div class="card-header">
+                <h2>Estructura de documentos</h2>
+              </div>
+              <ul class="list">
+                <li>📂 Contratos</li>
+                <li>📂 Facturas</li>
+                <li>📂 Presupuestos</li>
+                <li>📂 Informes</li>
+                <li>📂 Recursos</li>
+                <li>📂 Material de formación</li>
+                <li>📂 Documentos legales</li>
+                <li>📂 Material para clientes</li>
+              </ul>
+              <p class="muted">
+                En esta versión estática no se suben archivos, pero ya tienes la estructura mental y visual lista.
+              </p>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h2>Ejemplo – Documentos clave</h2>
+              </div>
+              <ul class="list">
+                <li>Contrato de servicios de consultoría</li>
+                <li>Acuerdo de confidencialidad (NDA)</li>
+                <li>Plantilla de presupuesto estándar</li>
+                <li>Plantilla de factura</li>
+                <li>Guía de bienvenida para nuevos clientes</li>
+                <li>Checklist de inicio de proyecto</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- SEGUIMIENTOS -->
+        <div class="section-view hidden" id="view-seguimientos">
+          <div class="card">
+            <div class="card-header">
+              <h2>Seguimientos por cliente – Ejemplo</h2>
+            </div>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Cliente</th>
+                  <th>Próxima acción</th>
+                  <th>Fecha</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Studio PixelWave</td>
+                  <td>Revisión de calendario editorial</td>
+                  <td>20/01/2026</td>
+                  <td><span class="status status-active">Pendiente</span></td>
+                </tr>
+                <tr>
+                  <td>LevelUp Esports</td>
+                  <td>Call de cierre de propuesta</td>
+                  <td>18/01/2026</td>
+                  <td><span class="status status-pending">Agendado</span></td>
+                </tr>
+                <tr>
+                  <td>GameMinds Agency</td>
+                  <td>Feedback sobre roadmap</td>
+                  <td>25/01/2026</td>
+                  <td><span class="status status-paused">En espera</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- FACTURACIÓN -->
+        <div class="section-view hidden" id="view-facturacion">
+          <div class="grid two-columns">
+            <div class="card">
+              <div class="card-header">
+                <h2>Calculadora de facturas</h2>
+              </div>
+              <form class="form" id="invoiceForm">
+                <div class="form-group">
+                  <label for="hours">Horas</label>
+                  <input type="number" id="hours" min="0" step="0.5" value="5" />
+                </div>
+                <div class="form-group">
+                  <label for="rate">Tarifa por hora (€)</label>
+                  <input type="number" id="rate" min="0" step="5" value="80" />
+                </div>
+                <div class="form-group">
+                  <label for="extra">Extras / Conceptos fijos (€)</label>
+                  <input type="number" id="extra" min="0" step="10" value="0" />
+                </div>
+                <div class="form-group">
+                  <label for="iva">IVA (%)</label>
+                  <input type="number" id="iva" min="0" max="30" step="1" value="21" />
+                </div>
+                <div class="form-group">
+                  <label for="retencion">Retención IRPF (%)</label>
+                  <input type="number" id="retencion" min="0" max="30" step="1" value="15" />
+                </div>
+                <button type="button" id="calcInvoice" class="btn-primary">Calcular factura</button>
+              </form>
+              <div class="invoice-result" id="invoiceResult">
+                <h4>Resultado</h4>
+                <p><strong>Base imponible:</strong> <span id="baseAmount">0 €</span></p>
+                <p><strong>IVA:</strong> <span id="ivaAmount">0 €</span></p>
+                <p><strong>Retención:</strong> <span id="retAmount">0 €</span></p>
+                <p><strong>Total a cobrar:</strong> <span id="totalAmount">0 €</span></p>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h2>Calculadora de presupuestos</h2>
+              </div>
+              <form class="form" id="quoteForm">
+                <div class="form-group">
+                  <label for="quoteServices">Servicios incluidos (texto)</label>
+                  <textarea id="quoteServices" rows="3" placeholder="Workshop, roadmap, seguimiento..."></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="quoteAmount">Importe total (€)</label>
+                  <input type="number" id="quoteAmount" min="0" step="50" value="1200" />
+                </div>
+                <div class="form-group">
+                  <label for="quoteIva">IVA (%)</label>
+                  <input type="number" id="quoteIva" min="0" max="30" step="1" value="21" />
+                </div>
+                <button type="button" id="calcQuote" class="btn-secondary">Calcular presupuesto</button>
+              </form>
+              <div class="invoice-result" id="quoteResult">
+                <h4>Resumen</h4>
+                <p><strong>Servicios:</strong> <span id="quoteServicesText">–</span></p>
+                <p><strong>Base:</strong> <span id="quoteBase">0 €</span></p>
+                <p><strong>IVA:</strong> <span id="quoteIvaAmount">0 €</span></p>
+                <p><strong>Total presupuesto:</strong> <span id="quoteTotal">0 €</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAREAS -->
+        <div class="section-view hidden" id="view-tareas">
+          <div class="grid two-columns">
+            <div class="card">
+              <div class="card-header">
+                <h2>Tareas internas – Ejemplo</h2>
+              </div>
+              <ul class="task-list" id="taskList">
+                <li class="task-item">
+                  <span>Definir oferta de consultoría para estudios indie</span>
+                  <span class="task-tag task-high">Alta</span>
+                </li>
+                <li class="task-item">
+                  <span>Preparar guía de bienvenida para nuevos clientes</span>
+                  <span class="task-tag task-medium">Media</span>
+                </li>
+                <li class="task-item">
+                  <span>Actualizar catálogo de herramientas recomendadas</span>
+                  <span class="task-tag task-low">Baja</span>
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h2>Añadir tarea rápida</h2>
+              </div>
+              <form class="form" id="taskForm">
+                <div class="form-group">
+                  <label for="taskText">Tarea</label>
+                  <input type="text" id="taskText" placeholder="Ej: Revisar propuesta de LevelUp Esports" />
+                </div>
+                <div class="form-group">
+                  <label for="taskPriority">Prioridad</label>
+                  <select id="taskPriority">
+                    <option value="Alta">Alta</option>
+                    <option value="Media" selected>Media</option>
+                    <option value="Baja">Baja</option>
+                  </select>
+                </div>
+                <button type="button" id="addTask" class="btn-primary">Añadir tarea</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTENIDO -->
+        <div class="section-view hidden" id="view-contenido">
+          <div class="grid two-columns">
+            <div class="card">
+              <div class="card-header">
+                <h2>Ideas de contenido – Ejemplo</h2>
+              </div>
+              <ul class="list">
+                <li>Hilo: “Errores que cometen los estudios indie al comunicar sus juegos”.</li>
+                <li>Vídeo: “Cómo pensar tu estudio como una marca, no solo como un juego”.</li>
+                <li>Newsletter: “El lado B de la consultoría en gaming”.</li>
+                <li>Post: “Qué debe tener una buena propuesta para publishers”.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h2>Calendario editorial – Ejemplo</h2>
+              </div>
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Día</th>
+                    <th>Formato</th>
+                    <th>Tema</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Lunes</td>
+                    <td>Post</td>
+                    <td>Tip rápido para estudios indie.</td>
+                  </tr>
+                  <tr>
+                    <td>Miércoles</td>
+                    <td>Vídeo corto</td>
+                    <td>Proceso real de consultoría.</td>
+                  </tr>
+                  <tr>
+                    <td>Viernes</td>
+                    <td>Newsletter</td>
+                    <td>Reflexión + caso práctico.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ESTRATEGIA -->
+        <div class="section-view hidden" id="view-estrategia">
+          <div class="grid two-columns">
+            <div class="card">
+              <div class="card-header">
+                <h2>Objetivos – Ejemplo</h2>
+              </div>
+              <ul class="list">
+                <li>Consolidar 3–5 clientes de consultoría premium en gaming.</li>
+                <li>Crear una plataforma propia que refleje tu forma de trabajar.</li>
+                <li>Lanzar una newsletter recurrente sobre consultoría y gaming.</li>
+                <li>Definir una oferta clara de servicios para estudios indie.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h2>Roadmap – Ejemplo</h2>
+              </div>
+              <ol class="list">
+                <li>Q1: Panel interno + estructura de negocio.</li>
+                <li>Q2: Web pública + posicionamiento de marca.</li>
+                <li>Q3: Automatizaciones básicas (formularios, onboarding, etc.).</li>
+                <li>Q4: Producto digital / toolkit para otros consultores.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONFIGURACIÓN -->
+        <div class="section-view hidden" id="view-configuracion">
+          <div class="card">
+            <div class="card-header">
+              <h2>Configuración del panel</h2>
+            </div>
+            <div class="detail">
+              <p class="muted">
+                Aquí en el futuro podrás ajustar colores, branding, login real y más.  
+                De momento, este panel está pensado como tu base de trabajo estática.
+              </p>
+              <ul class="list">
+                <li>Colores de marca (se ajustarán cuando definamos la web).</li>
+                <li>Tipografías limpias y legibles.</li>
+                <li>Estructura lista para integrarse con backend / Netlify.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
